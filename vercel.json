@@ -1,6 +1,12 @@
 {
-  "framework": "laravel",
-  "php": {
-    "version": "8.2"
-  }
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install && composer install",
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.php"
+    }
+  ]
 }
